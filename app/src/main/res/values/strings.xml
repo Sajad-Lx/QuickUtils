@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Quick Utils</string>
+    <string name="phone_info_button">Phone Info</string>
+    <string name="black_screen_button">Black Screen</string>
+    <string name="full_screen">Full Screen</string>
+    <string name="phone_info_title">Phone Info</string>
+    <string name="black_screen_title">Black Screen</string>
+    <string name="settings">Settings</string>
+    <string name="network_ping_button">Ping test</string>
+</resources>
