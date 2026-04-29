@@ -14,6 +14,11 @@ Quick Utils is a handy Android utility application built with Jetpack Compose. I
   - Configurable full-screen mode to hide system bars.
   - Prevents screen from dimming or turning off while active.
   - Double-tap back protection to prevent accidental exits.
+- **Debug Settings Helper**:
+  - Quickly monitor and toggle Developer Options and USB Debugging.
+  - Selective toggles to choose which settings to disable or enable.
+  - Persistent notification for easy reverting of settings.
+  - Quick Settings Tile for fast access from the notification shade.
 - **Modern UI**: Clean, Material 3 design with dark mode support and smooth animations.
 
 ## Tech Stack
@@ -32,6 +37,14 @@ Quick Utils is a handy Android utility application built with Jetpack Compose. I
    ```
 2. Open the project in **Android Studio (Ladybug or newer)**.
 3. Build and run the app on an Android device (API 30+).
+
+## Permissions
+
+Some features like the **Debug Settings Helper** require the `WRITE_SECURE_SETTINGS` permission to function. This permission can only be granted via ADB:
+
+```bash
+adb shell pm grant com.orion.quickutils android.permission.WRITE_SECURE_SETTINGS
+```
 
 ## Contributing
 
